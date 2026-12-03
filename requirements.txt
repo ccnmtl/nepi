@@ -19,7 +19,7 @@ zipp==4.1.2  # for flake8
 flake8==7.5.0
 tornado==6.6.1
 cssselect==1.6.0
-lxml==6.2.0
+lxml==6.2.1
 fuzzywuzzy==0.18.0
 pyasn1==0.6.5
 pyOpenSSL==26.4.0
